@@ -1,6 +1,11 @@
 api_keys.json
 *.env
 *.zip
+~$*
+*.docx
+*.pptx
+ISI_TEMPLATE_*.md
+LAPORAN_*.md
 models/*/checkpoints/
 __pycache__/
 *.pyc
